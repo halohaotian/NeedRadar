@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 
-const DOMAIN = 'https://needradar.10xsmart.com';
+const DOMAIN = 'https://needradar.net';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
